@@ -64,3 +64,6 @@ searchbtn .addEventListener("click",function() {
   
   
   });
+
+
+// simple weather forecast project
